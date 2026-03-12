@@ -1,0 +1,101 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[english]{babel}
+\usepackage[margin=0.5in]{geometry} 
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{xcolor}
+\usepackage{titlesec}
+\usepackage{fontawesome5} 
+
+% --- Colors ---
+\definecolor{primary}{RGB}{0, 70, 140} 
+\definecolor{secondary}{RGB}{50, 50, 50} 
+
+% --- Formatting ---
+\titleformat{\section}{\Large\bfseries\color{primary}}{}{0em}{}[\titlerule]
+\newcommand{\jobheader}[4]{
+    \noindent\textbf{#1} \hfill \textbf{#2} \\
+    \textit{#3} \hfill \textit{#4} \vspace{1pt}
+}
+
+\begin{document}
+
+% --- Header ---
+\begin{center}
+    {\Huge \textbf{CARLOS ENRIQUE MOSQUERA TRUJILLO}} \\ \vspace{5pt}
+    {\Large \textbf{Electronic Engineer | IoT Specialist | M.Sc. Industrial Automation}} \\ \vspace{5pt}
+    \small
+    \faEnvelope \ \href{mailto:cmosquerat@unal.edu.co}{cmosquerat@unal.edu.co} \quad
+    \faPhone \ +57 313 766 5143 \quad
+    \faMapMarker \ Manizales, Colombia \\
+    \faLinkedin \ \href{https://www.linkedin.com/in/cmosquerat56/}{/cmosquerat56}
+\end{center}
+
+% --- Summary ---
+\section{PROFESSIONAL SUMMARY}
+Electronic Engineer and M.Sc. in Industrial Automation with 6+ years of experience bridging the gap between hardware and cloud software. Expert in designing \textbf{End-to-End IoT solutions}, from edge data acquisition and embedded logic to scalable backend architectures on GCP. Proven track record in developing industrial monitoring systems, real-time data pipelines, and computer vision for automation. Skilled in \textbf{Python, SQL, and Industrial Protocols}, focused on building reliable, data-driven ecosystems for Industry 4.0.
+
+% --- Technical Skills ---
+\section{TECHNICAL SKILLS}
+\begin{itemize}[noitemsep, leftmargin=*]
+    \item \textbf{IoT \& Hardware:} Embedded Systems (ESP32, Raspberry Pi, Jetson Nano), SDR (Software Defined Radio), Firmware prototyping (MicroPython, C++), Sensor integration (I2C, SPI, UART).
+    \item \textbf{Communication \& Protocols:} MQTT, HTTP/REST, Modbus, LoRaWAN, TCP/IP, Linux Networking.
+    \item \textbf{Cloud \& Backend:} GCP (Cloud Run, Cloud SQL, Pub/Sub), Docker, Django REST Framework, Bash scripting, CI/CD.
+    \item \textbf{Data \& Edge AI:} SQL (PostgreSQL), Computer Vision (OpenCV, TensorFlow), Edge Computing, Real-time telemetry processing, Pyspark.
+    \item \textbf{Automation:} Industrial Automation systems, SLURM (HPC), PID control, Signal processing.
+\end{itemize}
+
+% --- Experience ---
+\section{PROFESSIONAL EXPERIENCE}
+
+\jobheader{Pontech Latam SAS}{Manizales, Colombia}{CTO \& Lead Engineer}{March 2024 -- Present}
+\begin{itemize}[noitemsep]
+    \item Architected \textbf{IoT-ready backend services} to ingest and process high-volume screening data from remote hardware devices.
+    \item Optimized SQL-based workflows for real-time monitoring of operational KPIs and device health traceability.
+    \item Implemented automated data normalization pipelines for heterogeneous data sources using \textbf{REST APIs} and background workers.
+    \item Led the migration of legacy services to a scalable \textbf{GCP infrastructure}, reducing latency in data availability for end-users.
+\end{itemize}
+
+\jobheader{Rapiscan Systems}{LATAM / Remote}{Sales Engineer \& Internal Tools Developer}{Nov 2023 -- Present}
+\begin{itemize}[noitemsep]
+    \item Developed technical dashboards to monitor the performance and compliance of large-scale aviation security infrastructure.
+    \item Designed data-driven tools to bridge the gap between complex hardware specifications and operational requirements for LATAM projects.
+    \item Automated technical reporting by integrating telemetry-style data from multiple field sources into unified analytical views.
+\end{itemize}
+
+\jobheader{Universidad de las Américas}{Ecuador / Remote}{Professor - Data Engineering \& IoT}{Jan 2024 -- Present}
+\begin{itemize}[noitemsep]
+    \item Leading the \textbf{IoT \& Data Engineering} module, focusing on scalable architectures for sensor data ingestion and Big Data processing.
+    \item Teaching advanced modules on data infrastructure, including real-time processing and efficient SQL for IoT workloads.
+\end{itemize}
+
+\jobheader{EFIGAS}{Manizales, Colombia}{Project Professional \& IoT Consultant}{Jun 2023 -- Nov 2023}
+\begin{itemize}[noitemsep]
+    \item Designed and implemented \textbf{IoT data pipelines} to enable remote monitoring of gas distribution parameters.
+    \item Developed automated execution routines for synchronizing field sensor data with centralized analytics layers.
+    \item Advised on the selection of communication protocols and hardware for operationalizing smart metering initiatives.
+\end{itemize}
+
+\jobheader{BIOS - High Performance Computing Center}{Manizales, Colombia}{HPC Manager / Vision Engineer}{Sep 2021 -- Jun 2023}
+\begin{itemize}[noitemsep]
+    \item Managed high-performance clusters for compute-intensive \textbf{Edge AI} and Vision workloads.
+    \item Developed a data-driven computer vision workflow for industrial defect detection, integrating ML models into production lines.
+    \item Implemented \textbf{ClearML} for experiment tracking and model versioning in industrial inspection systems.
+\end{itemize}
+
+% --- Education ---
+\section{EDUCATION}
+\jobheader{Universidad Nacional de Colombia}{Manizales, Colombia}{M.Sc. in Engineering - Industrial Automation}{Graduated 2025}
+\begin{itemize}[noitemsep]
+    \item \textbf{Distinction:} Laureate Thesis.
+    \item \textbf{Thesis:} Telecommunications analytics and Automatic Modulation Classification (AMC) using \textbf{Deep Learning and Software Defined Radio (SDR)}.
+\end{itemize}
+
+\jobheader{Universidad Nacional de Colombia}{Manizales, Colombia}{B.S. Electronic Engineering}{2022}
+
+% --- Languages ---
+\section{LANGUAGES}
+\textbf{Spanish:} Native \quad | \quad \textbf{English:} Advanced (B2)
+
+\end{document}
